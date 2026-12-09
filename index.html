@@ -35,6 +35,7 @@ h1{font-size:clamp(30px,6vw,42px);line-height:1.1;margin:22px 0 6px;text-wrap:ba
 .tabs{display:flex;gap:6px}
 .tabs a{flex:1;text-align:center;padding:12px 10px 10px;border-radius:14px 14px 0 0;color:#fff;text-decoration:none;font-weight:700;background:var(--deep);min-height:44px}
 .tabs a[aria-current=page]{background:var(--bg);color:var(--ink)}
+@media (max-width:520px){.tabs a{font-size:.82rem;padding:10px 4px 8px}}
 main{padding-block:22px 48px}
 .draft{background:var(--hmist);color:var(--harvest);border-radius:12px;padding:10px 14px;font-size:15px;font-weight:600;margin:0 0 18px}
 .meta{color:var(--muted);font-size:15px;margin:0 0 18px}
@@ -75,6 +76,7 @@ footer{border-top:1px solid var(--line);padding-block:20px 40px;color:var(--mute
     <nav class="tabs" aria-label="Documents">
       <a href="#privacy" id="tab-privacy">గోప్యత · Privacy</a>
       <a href="#terms" id="tab-terms">నిబంధనలు · Terms</a>
+      <a href="#delete" id="tab-delete">ఖాతా తొలగింపు · Delete account</a>
     </nav>
   </div>
 </header>
@@ -166,7 +168,7 @@ footer{border-top:1px solid var(--line);padding-block:20px 40px;color:var(--mute
 <ul class="plain">
 <li><b>Know</b> what personal data we hold about you.</li>
 <li><b>Correct or update</b> it. Most details can be changed in the app under <b>Me → My profile</b>.</li>
-<li><b>Delete</b> your account and data in the app under <b>Me → Delete my account</b>, or by email if you cannot open the app.</li>
+<li><b>Delete</b> your account and data in the app under <b>Me → Delete my account</b>, or <a href="#delete">by email</a> if you cannot open the app.</li>
 <li><b>Withdraw consent</b>: go off duty, turn off location, remove your photo, or turn off alerts. This does not affect what was done before.</li>
 <li><b>Nominate</b> a person to act for you if you die or cannot act.</li>
 <li><b>Complain</b> to our Grievance Officer (section 8), and if not satisfied, to the <b>Data Protection Board of India</b>.</li>
@@ -303,6 +305,46 @@ footer{border-top:1px solid var(--line);padding-block:20px 40px;color:var(--mute
 <h2 class="sec">12. Law and courts</h2>
 <p>These terms follow the laws of India. Courts at <b>Eluru, Andhra Pradesh</b> have jurisdiction over any dispute, subject to any right you have under consumer protection law.</p>
 </article>
+<!-- ================= DELETE ACCOUNT ================= -->
+<article id="delete" hidden>
+<p class="meta">Kolleru Wheels app · Last updated: 8 December 2026</p>
+
+<section class="glance" lang="te" aria-labelledby="dg">
+  <h2 id="dg">సంక్షిప్తంగా</h2>
+  <ul>
+    <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#1c6b4e"/><path d="M6 10l3 3 5-6" stroke="#fff" stroke-width="2" fill="none"/></svg><span>యాప్‌లో <b>నేను → నా ఖాతా తొలగించు</b> నొక్కండి. వెంటనే తొలగిపోతుంది.</span></li>
+    <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#1c6b4e"/><path d="M6 10l3 3 5-6" stroke="#fff" stroke-width="2" fill="none"/></svg><span>యాప్ తెరవలేకపోతే, మీ <b>మొబైల్ నంబర్</b>తో <b>kolleruwheels.help@gmail.com</b> కు మెయిల్ చేయండి. ఆ నంబర్‌కు ఫోన్ చేసి నిర్ధారించుకుని <b>7 రోజుల్లో</b> తొలగిస్తాం.</span></li>
+    <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#1c6b4e"/><path d="M6 10l3 3 5-6" stroke="#fff" stroke-width="2" fill="none"/></svg><span>ప్రొఫైల్, వాహనం, ఫోటోలు, లోడ్లు, కాల్ చరిత్ర అన్నీ తొలగిస్తాం. బ్యాకప్‌లో <b>30 రోజుల</b> వరకు ఉండవచ్చు.</span></li>
+  </ul>
+</section>
+
+<h2 class="sec">How to delete your Kolleru Wheels account</h2>
+<p><b>In the app (fastest).</b> Open Kolleru Wheels, go to <b>Me → Delete my account</b>, and confirm. Your account is deleted straight away and you are signed out.</p>
+<p><b>Without the app.</b> If you no longer have the app or cannot sign in, send an email to:</p>
+<div class="box">
+<p>Email: <a href="mailto:kolleruwheels.help@gmail.com?subject=Delete%20my%20Kolleru%20Wheels%20account">kolleruwheels.help@gmail.com</a></p>
+<p>Subject: <b>Delete my Kolleru Wheels account</b></p>
+<p>Write the <b>mobile number</b> you signed in with, and your name.</p>
+</div>
+<p>To make sure no one deletes another person's account, we will call or message that mobile number to confirm. After you confirm, we delete the account within <b>7 days</b> and reply to tell you it is done. We will never ask for your OTP code.</p>
+
+<h2 class="sec">What we delete</h2>
+<ul class="plain">
+<li>Your profile: name, village, role, language and profile photo.</li>
+<li>For drivers: vehicle details, vehicle photos, duty status, position and spot.</li>
+<li>Loads and bookings you posted.</li>
+<li>Call records you are part of.</li>
+<li>Your alert address and your sign-in (mobile number).</li>
+</ul>
+
+<h2 class="sec">What we keep, and for how long</h2>
+<ul class="plain">
+<li><b>Backups:</b> copies may stay in secure backups for up to <b>30 days</b>, then they are gone.</li>
+<li><b>Counts on a driver's card:</b> if a farmer deletes their account, a trip or 👍 they gave stays only as a number. Their name and number are removed.</li>
+<li><b>Legal holds:</b> we keep a record longer only if Indian law requires it, or it is needed for an open complaint or legal case.</li>
+</ul>
+<p>You can also ask us to delete only some data, such as your photo, without deleting the account. Most of it you can remove yourself under <b>Me → My profile</b>, or write to the same email.</p>
+</article>
 </main>
 
 <footer>
@@ -311,8 +353,8 @@ footer{border-top:1px solid var(--line);padding-block:20px 40px;color:var(--mute
 
 <script>
 {
-  const docs = { privacy: 'Privacy Policy', terms: 'Terms of Use' };
-  const owner = { p: 'privacy', t: 'terms' };
+  const docs = { privacy: 'Privacy Policy', terms: 'Terms of Use', delete: 'Delete your account' };
+  const owner = { p: 'privacy', t: 'terms', d: 'delete' };
   const show = () => {
     const h = location.hash.slice(1);
     let doc = docs[h] ? h : owner[h.charAt(0)] && h.charAt(1) === '-' ? owner[h.charAt(0)] : 'privacy';
